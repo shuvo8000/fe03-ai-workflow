@@ -96,6 +96,35 @@ body {
   color: #9aa5b1;
 }
 
+.form-group input.input-error {
+  border-color: #e53e3e;
+}
+
+.form-group input.input-error:focus {
+  border-color: #e53e3e;
+  box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.2);
+}
+
+.form-error {
+  min-height: 1.25rem;
+  font-size: 0.8125rem;
+  color: #e53e3e;
+}
+
+.form-message {
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.form-message--success {
+  color: #276749;
+  background-color: #f0fff4;
+  border: 1px solid #9ae6b4;
+}
+
 .form-group--checkbox {
   flex-direction: row;
   align-items: center;

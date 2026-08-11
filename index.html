@@ -13,7 +13,11 @@
       <p class="page-description">Update your personal information and notification preferences.</p>
     </header>
 
-    <form class="settings-form" action="#" method="post">
+    <form class="settings-form" action="#" method="post" novalidate>
+      <div class="form-message form-message--success" id="form-success" role="status" hidden>
+        Your settings have been saved.
+      </div>
+
       <fieldset class="form-section">
         <legend class="visually-hidden">Personal information</legend>
 
@@ -25,7 +29,9 @@
             name="name"
             autocomplete="name"
             placeholder="Enter your full name"
+            aria-describedby="name-error"
           >
+          <span class="form-error" id="name-error" role="alert"></span>
         </div>
 
         <div class="form-group">
@@ -36,7 +42,9 @@
             name="email"
             autocomplete="email"
             placeholder="Enter your email address"
+            aria-describedby="email-error"
           >
+          <span class="form-error" id="email-error" role="alert"></span>
         </div>
       </fieldset>
 
