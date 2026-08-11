@@ -96,6 +96,56 @@ body {
   color: #9aa5b1;
 }
 
+.form-group input[aria-invalid="true"] {
+  border-color: #c53030;
+  box-shadow: 0 0 0 1px #c53030;
+}
+
+.form-group input[aria-invalid="true"]:focus {
+  border-color: #c53030;
+  box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.2);
+}
+
+.field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.375rem;
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #9b2c2c;
+}
+
+.field-error::before {
+  flex-shrink: 0;
+  content: "Error:";
+  font-weight: 700;
+}
+
+.form-feedback {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.form-feedback--success {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #9ae6b4;
+  border-radius: 0.5rem;
+  color: #22543d;
+  background-color: #f0fff4;
+}
+
+.form-feedback--success::before {
+  flex-shrink: 0;
+  content: "Success:";
+  font-weight: 700;
+}
+
 .form-group--checkbox {
   flex-direction: row;
   align-items: center;
